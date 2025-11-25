@@ -1,0 +1,30 @@
+{
+  "name": "dojo-spas-toolkit",
+  "version": "1.0.12",
+  "type": "module",
+  "description": "A CLI tool for generating Dojo RL agent projects with SPA interfaces.",
+  "license": "ISC",
+  "author": "Your Name <your.email@example.com>",
+  "bin": {
+    "dojo-spas-toolkit": "./bin/dojo.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "keywords": [
+    "dojo",
+    "cli",
+    "rl",
+    "agent",
+    "spa",
+    "toolkit",
+    "scaffolding"
+  ],
+  "dependencies": {
+    "commander": "^14.0.2",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^10.1.2"
+  }
+}

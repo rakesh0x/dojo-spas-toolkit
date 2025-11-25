@@ -1,0 +1,4 @@
+env: "replace-me"
+spa_path: "./spa"
+agent: "agent.py"
+    
